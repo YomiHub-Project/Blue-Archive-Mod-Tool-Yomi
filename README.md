@@ -1,5 +1,6 @@
 <p align="center">
-  <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode"><img width=160px height=160px src="https://raw.githubusercontent.com/YomiHub-Project/Yomi-Logo/main/Yomi-Game%20Mode.png" alt="Yomi-Game Mod Launcher"></a>
+  <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode"><img width=120px height=120px src="https://raw.githubusercontent.com/YomiHub-Project/Yomi-Logo/main/Yomi-Game%20Mode.png" alt="Yomi-Game Mod Launcher"></a>
+  <img width=96px height=96px src="https://yomihub-project.github.io/Yomi-Website/game-mod/icons/ba.png" alt="Blue Archive">
 </p>
 
 <h3 align="center">Blue-Archive-Mod-Tool-Yomi</h3>
@@ -7,7 +8,7 @@
 <div align="center">
 
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
-[![Extension](https://img.shields.io/badge/extension-ba%201.0.1-blue.svg)](extension.json)
+[![Extension](https://img.shields.io/badge/extension-ba%201.0.2-blue.svg)](extension.json)
 [![Launcher](https://img.shields.io/badge/launcher-%E2%89%A5%200.0.4-orange.svg)](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
@@ -15,52 +16,74 @@
 
 ---
 
-<p align="center"> Extension <b>Blue Archive</b> cho <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">Yomi-Game Mod Launcher</a>: quản lý mod skin/asset (thay tệp, có sao lưu và khôi phục), tìm mod và khởi chạy game.
-    <br> Blue Archive extension for Yomi-Game Mod Launcher: skin/asset mod manager (file replacement with backup/restore), mod search and game launch.
+<p align="center"> Extension <b>Blue Archive</b> cho <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">Yomi-Game Mod Launcher</a>: Quản lý mod skin/asset (thay tệp AssetBundle, có sao lưu/khôi phục) cho Blue Archive (PC/Steam).
+    <br> Blue Archive extension for Yomi-Game Mod Launcher: Skin/asset mod manager (AssetBundle replacement with backup/restore) for Blue Archive (PC/Steam).
 </p>
 
 ## 📝 Mục lục / Table of Contents
 - [Giới thiệu / About](#about)
 - [Bắt đầu / Getting Started](#getting_started)
 - [Sử dụng / Usage](#usage)
-- [Định dạng / Format](#format)
+- [Kiểm thử / Running the tests](#tests)
+- [Phát hành / Deployment](#deployment)
+- [Xây dựng bằng / Built Using](#built_using)
+- [Đóng góp / Contributing](#contributing)
 - [Tác giả / Authors](#authors)
 - [Ghi nhận / Acknowledgements](#acknowledgement)
 
 ## 🧐 Giới thiệu / About <a name = "about"></a>
 Mỗi game trong Yomi-Game Mod Launcher là một *extension* (mô hình kho extension của Aniyomi / Mangayomi / Nekoyomi).
-Kho này chỉ chứa tệp mô tả `extension.json` — **không chứa mã thực thi**.
+Kho này chỉ chứa tệp mô tả `extension.json` (dữ liệu, **không có mã thực thi**). Từ launcher **0.0.5**, extension **không còn được nhúng sẵn**: launcher đọc danh sách từ website [Yomi-Website / game-mod](https://yomihub-project.github.io/Yomi-Website/game-mod/) rồi tải `extension.json` từ kho này.
 
-- Mã extension: `ba` · phiên bản `1.0.1` · cần launcher ≥ `0.0.4`
-- Kiểu mod: **asset** (`modType: asset`, `inject: none`) — game không dùng 3Dmigoto; mod là các tệp thay thế tài nguyên game
-- Tệp thực thi: `BlueArchive.exe` (được chọn exe bất kỳ: `exeAny: true`)
-- Tìm mod: GameBanana (game id 22951); AyakaMods khi bật NSFW 18+
-- Chỉ hỗ trợ **mod hình ảnh/skin**. Không hỗ trợ bot, macro tự động, chỉnh bộ nhớ, vượt anti-cheat.
+| | |
+|---|---|
+| Mã extension | `ba` |
+| Phiên bản | `1.0.2` (cần launcher ≥ `0.0.4`) |
+| Kiểu mod | asset (thay tệp AssetBundle) |
+| Tệp game | `BlueArchive.exe` |
+| Nguồn tìm mod | GameBanana (game id 22951); ModDB, ModWorkshop (tìm toàn trang theo tên game) |
+
+- Skin Menu: chọn biến thể skin cho từng tệp nhân vật.
+- Chỉ hỗ trợ **mod hình ảnh/skin**. Không có bot, macro, chỉnh bộ nhớ, vượt anti-cheat hay gian lận.
 
 ## 🏁 Bắt đầu / Getting Started <a name = "getting_started"></a>
-Extension chính thức được nhúng sẵn trong launcher **0.0.4+**. Để cập nhật hoặc cài lại:
-**Cài đặt → Extension → Kiểm tra cập nhật extension** (hoặc **Thêm repo extension** → `YomiHub-Project/Blue-Archive-Mod-Tool-Yomi`).
+### Yêu cầu / Prerequisites
+- [Yomi-Game Mod Launcher](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases/latest) ≥ `0.0.4` (Windows 7 SP1+ x86/x64, Windows 10+ ARM64, Linux qua Wine/Proton).
+- Đã cài Blue Archive bản PC.
 
-Built into launcher 0.0.4+. Update/reinstall: **Settings → Extensions → Check for extension updates** (or **Add extension repo**).
+### Cài đặt / Installing
+1. Mở launcher → **Cài đặt → Extension → Kho Extension** → chọn **Blue Archive** → **Cài đặt** (hoặc **Cài tất cả extension chính thức**).
+2. Hoặc **Thêm Repo Extension** → dán `YomiHub-Project/Blue-Archive-Mod-Tool-Yomi` (hoặc link website `https://yomihub-project.github.io/Yomi-Website/game-mod/`).
+
+Open the launcher → **Settings → Extensions → Extension catalog** → **Blue Archive** → **Install**, or **Add extension repo** → `YomiHub-Project/Blue-Archive-Mod-Tool-Yomi`.
 
 ## 🎈 Sử dụng / Usage <a name="usage"></a>
 1. Chọn **Blue Archive** ở thanh bên → **Tự dò** hoặc **Chọn tệp game**.
-2. **Nhập mod** (.zip/.7z/.rar hoặc thư mục). Cấu trúc tệp trong mod phải giống thư mục game, ví dụ `BlueArchive_Data\StreamingAssets\...\*.bundle`.
-3. Bật mod → launcher sao lưu tệp gốc rồi chép tệp mod. Tắt mod → trả lại tệp gốc.
-4. Sau khi game cập nhật: **Áp dụng lại**. Muốn trả game về nguyên bản: **Khôi phục game gốc**.
+2. **Nhập mod** (.zip/.7z/.rar/.tar/.gz/.xz/.cab/.iso, tệp chia phần, hoặc thư mục) hoặc **Tìm mod** trên các website ở trên.
+3. Bật/tắt mod, preset, Mod Menu/Skin Menu (chỉ đổi skin), **Chạy game**.
+4. Bật/tắt extension này: **Cài đặt → Extension** (game ẩn/hiện ở thanh bên, mod được giữ nguyên).
 
 > ⚠️ Mod có thể vi phạm điều khoản dịch vụ của game. Người dùng tự chịu rủi ro với tài khoản của mình.
 
-## 📄 Định dạng / Format <a name = "format"></a>
-Xem [Hướng dẫn tạo Extension](https://github.com/YomiHub-Project/Yomi-Game-Mode/blob/main/docs/EXTENSION_GUIDE.md) (đặc tả đầy đủ các trường của `extension.json`).
-Khi sửa `extension.json` hãy tăng `version` để launcher nhận bản cập nhật.
+## 🔧 Kiểm thử / Running the tests <a name = "tests"></a>
+Launcher kiểm tra `extension.json` khi cài (JSON hợp lệ, `id` an toàn, tên exe không chứa đường dẫn, `assetRoot`/`pakSubdir` không thoát khỏi thư mục game, `minAppVersion`). Kiểm thử tự động: `YomiGameModLauncher.exe --selftest --exit --ext-dir <thư mục chứa extension.json>`.
+
+## 🚀 Phát hành / Deployment <a name = "deployment"></a>
+Sửa `extension.json` → tăng `version` → push lên `main` → cập nhật số phiên bản trong `game-mod/extensions.json` của [Yomi-Website](https://github.com/YomiHub-Project/Yomi-Website). Launcher hiện **"Có bản cập nhật"** trong Cài đặt → Extension.
+
+## ⛏️ Xây dựng bằng / Built Using <a name = "built_using"></a>
+- JSON (schema 1) — [Hướng dẫn tạo Extension](https://github.com/YomiHub-Project/Yomi-Game-Mode/blob/main/docs/EXTENSION_GUIDE.md)
+- [Yomi-Game Mod Launcher](https://github.com/YomiHub-Project/Yomi-Game-Mode) — C++17 / Win32 native
+
+## 🤝 Đóng góp / Contributing <a name = "contributing"></a>
+Mở issue hoặc pull request. Mọi thay đổi phải giữ nguyên tắc: chỉ mod hình ảnh, không gian lận, không đóng gói tài sản thương hiệu.
 
 ## ✍️ Tác giả / Authors <a name = "authors"></a>
 - [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project**
 
 ## 🎉 Ghi nhận / Acknowledgements <a name = "acknowledgement"></a>
-- Tham khảo: SchaleDB/SchaleDB, Agent-0808/BA-Modding-Toolkit, lihaohong6/BlueArchiveModels, dungdinhmanh/Blue-Archive-Linux; GameBanana API; mô hình extension của Aniyomi / Mangayomi.
-- Tên và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
+- Tham khảo: Agent-0808/BA-Modding-Toolkit, SchaleDB/SchaleDB, lihaohong6/BlueArchiveModels, dungdinhmanh/Blue-Archive-Linux; mô hình extension của Aniyomi / Mangayomi / Nekoyomi.
+- Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
 
 ## Giấy phép / License
 GPL-3.0 — xem [LICENSE](LICENSE).
