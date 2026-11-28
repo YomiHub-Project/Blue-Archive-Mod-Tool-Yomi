@@ -7,7 +7,7 @@
 <div align="center">
 
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
-[![Extension](https://img.shields.io/badge/extension-ba%201.0.0-blue.svg)](extension.json)
+[![Extension](https://img.shields.io/badge/extension-ba%201.0.1-blue.svg)](extension.json)
 [![Launcher](https://img.shields.io/badge/launcher-%E2%89%A5%200.0.4-orange.svg)](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
@@ -31,7 +31,7 @@
 Mỗi game trong Yomi-Game Mod Launcher là một *extension* (mô hình kho extension của Aniyomi / Mangayomi / Nekoyomi).
 Kho này chỉ chứa tệp mô tả `extension.json` — **không chứa mã thực thi**.
 
-- Mã extension: `ba` · phiên bản `1.0.0` · cần launcher ≥ `0.0.4`
+- Mã extension: `ba` · phiên bản `1.0.1` · cần launcher ≥ `0.0.4`
 - Kiểu mod: **asset** (`modType: asset`, `inject: none`) — game không dùng 3Dmigoto; mod là các tệp thay thế tài nguyên game
 - Tệp thực thi: `BlueArchive.exe` (được chọn exe bất kỳ: `exeAny: true`)
 - Tìm mod: GameBanana (game id 22951); AyakaMods khi bật NSFW 18+

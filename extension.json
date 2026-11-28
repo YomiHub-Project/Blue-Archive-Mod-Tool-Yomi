@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ba",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": {
     "vi": "Blue Archive",
     "en": "Blue Archive"
@@ -39,5 +39,6 @@
     "curseforge": 0
   },
   "steamAppIds": [],
-  "epicAppNames": []
+  "epicAppNames": [],
+  "source": "exe/folder data: Blue Archive Steam/Nexon PC client"
 }
