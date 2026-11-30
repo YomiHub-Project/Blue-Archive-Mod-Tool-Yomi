@@ -79,10 +79,18 @@ Sửa `extension.json` → tăng `version` → push lên `main` → cập nhật
 Mở issue hoặc pull request. Mọi thay đổi phải giữ nguyên tắc: chỉ mod hình ảnh, không gian lận, không đóng gói tài sản thương hiệu.
 
 ## ✍️ Tác giả / Authors <a name = "authors"></a>
-- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project**
+- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project** (extension, manifest, launcher).
+- Tác giả các dự án GitHub liên quan tới game này / Authors of the related GitHub projects:
+  - [dungdinhmanh/Blue-Archive-Linux](https://github.com/dungdinhmanh/Blue-Archive-Linux) — tác giả **dungdinhmanh**, giấy phép GPL-3.0 (đã tích hợp: Linux/Wine)
+  - [SchaleDB/SchaleDB](https://github.com/SchaleDB/SchaleDB) — tác giả **SchaleDB**, giấy phép Không có LICENSE (tham khảo: tên nhân vật cho Skin Menu)
+  - [dungdinhmanh/BlueArchiveAPI](https://github.com/dungdinhmanh/BlueArchiveAPI) — tác giả **dungdinhmanh**, giấy phép AGPL-3.0 (tham khảo)
+  - [lihaohong6/BlueArchiveModels](https://github.com/lihaohong6/BlueArchiveModels) — tác giả **lihaohong6**, giấy phép Không có LICENSE (tham khảo)
+  - [Agent-0808/BA-Modding-Toolkit](https://github.com/Agent-0808/BA-Modding-Toolkit) — tác giả **Agent-0808**, giấy phép GPL-3.0 (đã tích hợp)
+  - [dungdinhmanh/blue-archive-data](https://github.com/dungdinhmanh/blue-archive-data) — tác giả **dungdinhmanh**, giấy phép Không có LICENSE (tham khảo)
+- Danh sách đầy đủ (gồm trình quản lý mod, công cụ chung, phần mềm đi kèm, dự án không tích hợp và lý do): **[CREDITS.md](CREDITS.md)**.
 
 ## 🎉 Ghi nhận / Acknowledgements <a name = "acknowledgement"></a>
-- Tham khảo: Agent-0808/BA-Modding-Toolkit, SchaleDB/SchaleDB, lihaohong6/BlueArchiveModels, dungdinhmanh/Blue-Archive-Linux; mô hình extension của Aniyomi / Mangayomi / Nekoyomi.
+- Mô hình extension: aniyomiorg/aniyomi, kodjodevf/mangayomi, Seguaz/Nekoyomi. Quản lý mod: SpectrumQT/XXMI-Launcher, SilvVF/HoyoModManagerGo, jpbhatt21 & uyujkk/Integrated Mod Manager, Nexus-Mods/NexusMods.App.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
 
 ## Giấy phép / License
